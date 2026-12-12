@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Semester Timetable</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f3f0ff;
+            margin: 0;
+            padding: 20px;
+            color: #2d2a4a;
+        }
+
+        .header {
+            background: linear-gradient(90deg, #5b3cc4, #8e6cf0);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 12px;
+            max-width: 900px;
+            margin: 0 auto 25px auto;
+        }
+        .header img {
+            height: 70px;
+            background: white;
+            padding: 6px;
+            border-radius: 8px;
+        }
+        .header h1 { margin: 10px 0 4px 0; font-size: 24px; }
+        .header p  { margin: 0; font-size: 14px; }
+
+        h2 {
+            text-align: center;
+            color: #5b3cc4;
+            margin-top: 30px;
+        }
+
+        table {
+            margin: 10px auto;
+            border-collapse: collapse;
+            width: 90%;
+            max-width: 900px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        th, td {
+            border: 1px solid #d0c8f5;
+            padding: 10px;
+            text-align: center;
+            font-size: 14px;
+        }
+        th {
+            background-color: #5b3cc4;
+            color: white;
+        }
+        td.time {
+            background-color: #ede8ff;
+            font-weight: bold;
+        }
+        td.free {
+            background-color: #f5f5f5;
+            color: #999;
+            font-style: italic;
+        }
+
+        /* Subject colours: change or add your own */
+        td.s1 { background-color: #ffd6e0; }
+        td.s2 { background-color: #d6f0ff; }
+        td.s3 { background-color: #d9f7d6; }
+        td.s4 { background-color: #fff3c4; }
+        td.s5 { background-color: #ffe0cc; }
+        td.s6 { background-color: #e5d6ff; }
+
+        .subjects td { text-align: left; }
+        .subjects th { background-color: #2e8b57; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <!-- EDIT: put your own college logo file name here -->
+        <img src="logo.png" alt="College Logo">
+        <h1>My Semester Timetable</h1>
+        <!-- EDIT: your name, register number, department, semester -->
+        <p>Name: YOUR NAME &nbsp;|&nbsp; Reg No: YOUR REG NO &nbsp;|&nbsp; Dept: YOUR DEPT &nbsp;|&nbsp; Semester: YOUR SEM</p>
+    </div>
+
+    <h2>Weekly Timetable</h2>
+    <table>
+        <tr>
+            <th>Day / Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+            <th>Saturday</th>
+        </tr>
+
+        <!-- EDIT: change the times and the subject short names in each row -->
+        <tr>
+            <td class="time">8:00 - 9:30</td>
+            <td class="s1">SUB1</td>
+            <td class="s2">SUB2</td>
+            <td class="s3">SUB6</td>
+            <td class="s4">SUB5</td>
+            <td class="s5">SUB2</td>
+            <td class="s6">SUB6</td>
+        </tr>
+        <tr>
+            <td class="time">9:45 - 11:15</td>
+            <td class="s2">SUB1</td>
+            <td class="s1">free slot</td>
+            <td class="free">free slot</td>
+            <td class="s6">S7</td>
+            <td class="free">free slot</td>
+            <td class="s3">free slot</td>
+        </tr>
+        <tr>
+            <td class="time">1:15 - 2:45</td>
+            <td class="free">SUB2</td>
+            <td class="s4">SUB4</td>
+            <td class="s5">free slot</td>
+            <td class="free">SUB4</td>
+            <td class="s1">free slot</td>
+            <td class="free">SUB5</td>
+        </tr>
+        <tr>
+            <td class="time">3:00 - 4:30</td>
+            <td class="s3">SUB3</td>
+            <td class="free">SUB3</td>
+            <td class="free">SUB 4</td>
+            <td class="s2">free slot</td>
+            <td class="s6">free slot</td>
+            <td class="s5">free slot</td>
+        </tr>
+    </table>
+
+    <h2>Subject Details</h2>
+    <table class="subjects">
+        <tr>
+            <th>S.No</th>
+            <th>Subject Code</th>
+            <th>Subject Name</th>
+        </tr>
+
+        <!-- EDIT: your real subjects -->
+        <tr><td>1</td><td>CODE1</td><td>Career Development skills (SUB1)</td></tr>
+        <tr><td>2</td><td>CODE2</td><td>Python (SUB2)</td></tr>
+        <tr><td>3</td><td>CODE3</td><td>Engineering design and modelling (SUB3)</td></tr>
+        <tr><td>4</td><td>CODE4</td><td>Fundamentals of web application and development(SUB4)</td></tr>
+        <tr><td>5</td><td>CODE5</td><td>Public Speaking (SUB4)</td></tr>
+        <tr><td>6</td><td>CODE6</td><td>Calculas and matrix algebra (SUB6)</td></tr>
+        <tr><td>7</td><td>CODE7</td><td>Engineering mechanics and product development(SUB7)</td></tr>
+
+    </table>
+
+</body>
+</html>
